@@ -18,7 +18,7 @@ const profile = await reader.singletons.profile.readOrThrow();
 
 // The avatar is optional in the admin. Keystatic stores an uploaded image as a
 // public path like /images/avatar/me.jpg; when none is set, use a placeholder.
-const avatar = profile.avatar ?? 'https://assets.codepen.io/16425/image-placeholder.png';
+const avatar = profile.avatar ?? 'src/images/macy.JPG';
 ---
 
 {/* Layout provides <html>, <head> and the styled <body>; the <title> is passed as a prop. */}
@@ -26,7 +26,7 @@ const avatar = profile.avatar ?? 'https://assets.codepen.io/16425/image-placehol
   {/* A single narrow, centred column that works on phones and wide screens alike. */}
   <main class="mx-auto max-w-md px-6 py-16 text-center">
     {/* alt="" marks the avatar as decorative: the name right below already identifies the person. */}
-    <img src={avatar} alt="" class="mx-auto size-full" />
+    <img src={avatar} alt="" class="mx-auto w-64 h-64 rounded-full object-cover" />
     <h1 class="mt-4 text-xl font-semibold">{profile.name}</h1>
     <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.bio}</p>
 
