@@ -28,7 +28,7 @@ const avatar = profile.avatar ?? 'src/images/macy.JPG';
     {/* alt="" marks the avatar as decorative: the name right below already identifies the person. */}
     <img src={avatar} alt="" class="mx-auto w-64 h-64 rounded-full object-cover" />
     <h1 class="mt-4 text-xl font-semibold">{profile.name}</h1>
-    <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{profile.bio}</p>
+    <p class="mt-1 text-sm text-olive-200 dark:text-neutral-400">{profile.bio}</p>
 
     {/*
       One <li> per link, in the order set in the admin. The shared `.link`
@@ -41,7 +41,7 @@ const avatar = profile.avatar ?? 'src/images/macy.JPG';
     <ul class="mt-8 space-y-3">
       {profile.links.map((link) => (
         <li>
-          <a href={link.href} class="link">
+          <a href={link.href} class="link border-none bg-olive-600 transition-transform duration-300 ease-in-out hover:scale-105">
             {link.icon && <img src={link.icon} alt="" class="link-icon" />}
             <span>{link.label}</span>
           </a>

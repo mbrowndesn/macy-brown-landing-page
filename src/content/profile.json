@@ -4,23 +4,15 @@
   "links": [
     {
       "label": "Website",
-      "href": "#",
-      "icon": "/images/icons/website.svg"
-    },
-    {
-      "label": "Social",
-      "href": "#",
-      "icon": "/images/icons/social.svg"
+      "href": "https://macylynn.com/"
     },
     {
       "label": "GitHub",
-      "href": "#",
-      "icon": "/images/icons/github.svg"
+      "href": "https://github.com/mbrowndesn"
     },
     {
       "label": "Contact",
-      "href": "mailto:you@example.com",
-      "icon": "/images/icons/contact.svg"
+      "href": "mailto:macybrown919@gmail.com"
     }
   ]
 }
